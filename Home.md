@@ -20,3 +20,6 @@ When the user mouse hovers over Image I or Image II, the background of the empty
 
 [Javascript](https://github.com/tdctkz/Web_ICP4/blob/main/sources/Hover/hover.js)
 
+### Output
+
+![](https://github.com/tdctkz/Web_ICP4/blob/main/documents/hover.png)
