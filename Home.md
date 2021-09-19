@@ -54,11 +54,11 @@ Finally, the noSuchuser function alert to set the elements such that a suitable 
 
 [html](https://github.com/tdctkz/Web_ICP4/blob/main/sources/GitHubUserFinder/index.html)
 
-[css](https://github.com/tdctkz/Web_ICP4/blob/main/sources/GitHubUserFinder/style.html)
+[css](https://github.com/tdctkz/Web_ICP4/blob/main/sources/GitHubUserFinder/style.css)
 
-[Javascript](https://github.com/tdctkz/Web_ICP4/blob/main/sources/GitHubUserFinder/script.html)
+[Javascript](https://github.com/tdctkz/Web_ICP4/blob/main/sources/GitHubUserFinder/script.js)
 
-[jquery](https://github.com/tdctkz/Web_ICP4/blob/main/sources/GitHubUserFinder/jquery.html)
+[jquery](https://github.com/tdctkz/Web_ICP4/blob/main/sources/GitHubUserFinder/jquery.js)
 
 ### Output
 
